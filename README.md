@@ -1,33 +1,29 @@
-# FOMO app referral code: GOLD100 (as of November 2026)
+# GOLD100: the FOMO referral code for lower trading fees
 
-**GOLD100 is the FOMO app referral code.** Type it into the code box while you create your FOMO account, and your trading fee drops by 10%, from 0.50% to 0.45%.
+If you are about to open a FOMO account, the code to type is **GOLD100**. It takes your per-trade fee from 0.50% to 0.45%, which is a 10% discount on percentage-rate trades.
 
-![The FOMO code box with GOLD100 typed in](signup-field.png)
+| Code | Offer | Where to enter | Updated |
+|---|---|---|---|
+| GOLD100 | 10% off trading fees (0.50% to 0.45%) | Referral code box in the FOMO app or website | December 2026 |
 
-## Where does GOLD100 go in the FOMO app?
+## Quick start
 
-The app asks for a code during sign-up. That box is the only place it counts, so fill it in before you finish registering.
+- Install FOMO or open the web app and begin sign-up.
+- Find the referral code box (it sits in sign-up and in the Rewards area).
+- Enter `GOLD100`.
+- Make a trade. The fee line on your receipt should read 0.45%.
 
-## How do I sign up with GOLD100?
+## A worked example
 
-1. Install FOMO and start creating an account.
-2. When the code box appears, type `GOLD100` in capitals.
-3. Make sure the app accepts it before moving on.
-4. Finish the remaining verification steps.
+Swap $2,500 of one token for another. At 0.50% the fee is $12.50. With GOLD100 it is $11.25, so $1.25 stays in your wallet. Do ten trades of that size and the difference is $12.50.
 
-## What does the code change?
+## Short answers
 
-Only the fee. Trades are charged 0.45% instead of the standard 0.50%. Nothing else about the app changes.
+**Where does GOLD100 come from?** FOMO turns an account username into a link, fomo.family/r/GOLD100, and the same handle works as the typed code.
 
-## What mistakes stop the code from working?
+**What is the deadline to enter it?** Before your first trade.
 
-- Skipping the box and planning to add the code later.
-- A stray space before or after the code.
-- Typing GOLD10 or GOLD1OO (letter O instead of zero).
-
-## Quick FAQ
-
-**Is the discount guaranteed forever?** FOMO sets its own fees and can change them. The figure above is what applied as of November 2026.
+**Which trades get the discount?** Percentage-rate trades. Fixed-fee tokens and tiny Solana trades keep their fixed amounts.
 
 ---
-*Disclosure: this is our referral code, and we may earn a reward when it is used. Crypto trading carries risk.*
+*Crypto assets can lose value. Not investment advice. Disclosure: GOLD100 is our referral code and we may be rewarded when it is used.*
